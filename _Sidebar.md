@@ -4,8 +4,8 @@
 * [Snake](https://github.com/Hanzalt/Urx_documentation/wiki/Snake)
 * [What all can URX do](https://github.com/Hanzalt/Urx_documentation/wiki/What-all-can-URX-do)
 # **Second part - assembly of URX**
-* Content of kit
-* First pack
-* Second pack
-* Third pack
-* Putting URX together
+* [Content of kit](https://github.com/Hanzalt/Urx_documentation/wiki/Content-of-kit)
+* [First pack](https://github.com/Hanzalt/Urx_documentation/wiki/First-pack)
+* [Second pack](https://github.com/Hanzalt/Urx_documentation/wiki/Second-pack)
+* [Third pack](https://github.com/Hanzalt/Urx_documentation/wiki/Third-pack)
+* [Putting URX together](https://github.com/Hanzalt/Urx_documentation/wiki/Putting-URX-together)
