@@ -9,3 +9,7 @@
 * [Second pack](https://github.com/Hanzalt/Urx_documentation/wiki/Second-pack)
 * [Third pack](https://github.com/Hanzalt/Urx_documentation/wiki/Third-pack)
 * [Putting URX together](https://github.com/Hanzalt/Urx_documentation/wiki/Putting-URX-together)
+# **Third part - detailed description of URX**
+* Schematic
+* Description of code
+* Datasheets
