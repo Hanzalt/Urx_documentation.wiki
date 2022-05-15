@@ -8,4 +8,4 @@
 * First pack
 * Second pack
 * Third pack
-* Putting console togheter
+* Putting URX together
