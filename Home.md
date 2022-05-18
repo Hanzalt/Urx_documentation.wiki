@@ -5,8 +5,11 @@ Welcome to the Urx_documentation wiki!
 | Type          | Specification      |
 | ------------- | ------------------ |
 | Brain         | Arduino nano every | 
-| col 2 is      | centered           |
-| zebra stripes | are neat           |
+| Batttery      | li-ion 2600mAh     |
+| Main display  | 16x16 led matrix   |
+| Second display| Arduino nano every | 
+| Batttery      | li-ion 2600mAh     |
+| Main display  | 16x16 led matrix   |
 
 
 
