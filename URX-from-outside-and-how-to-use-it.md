@@ -1,1 +1,9 @@
-# Appearance of the URX
+# Appearance of URX
+
+# How to handle URX
+* Don't throw the console. The console has no wings.
+* Don't rattle the console.
+* URX is an electronic device, so treat it as an electronic device should be treated. That means URX can't swim.
+* Do not press on the displays.
+* Do not poke the speaker holes.
+* Don't try to dent the buttons.
