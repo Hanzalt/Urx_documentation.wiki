@@ -1,5 +1,5 @@
 # Appearance of URX
-[[https://github.com/Hanzalt/Urx_documentation/blob/main/wiki_images/shora.jpg|width=200px]]
+[[https://github.com/Hanzalt/Urx_documentation/blob/main/wiki_images/shora.jpg|width=500px]]
 # How to handle URX
 * Don't throw the console. The console has no wings.
 * Don't rattle the console.
