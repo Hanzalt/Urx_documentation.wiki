@@ -9,9 +9,9 @@
 7. Back button (B)
 8. Left
 # How to handle URX
-* Don't throw the console. The console has no wings.
+* Don't throw the console. 
 * Don't rattle the console.
-* URX is an electronic device, so treat it as an electronic device should be treated. That means URX can't swim.
+* URX is an electronic device, so treat it as an electronic device should be treated. 
 * Do not press on the displays.
 * Do not poke the speaker holes.
 * Don't try to dent the buttons.
