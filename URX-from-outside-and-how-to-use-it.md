@@ -1,5 +1,5 @@
 # Appearance of URX
-[[https://github.com/Hanzalt/Urx_documentation/blob/main/wiki_images/shora.jpg|width=1000px]]
+[[https://github.com/Hanzalt/Urx_documentation/blob/main/wiki_images/shora.svg|width=1000px]]
 1. led dot matrix display 16x16
 2. OLED 0.9" display
 3. Accept button (A)
