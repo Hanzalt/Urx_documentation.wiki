@@ -1,7 +1,7 @@
 [[https://github.com/Hanzalt/Urx_documentation/blob/main/wiki_images/logo_final.svg|width=250px]]
 * [Home page](https://github.com/Hanzalt/Urx_documentation/wiki)
 # **First part - starting**
-* [URX from outside and how to use it](https://github.com/Hanzalt/Urx_documentation/wiki/URX-from-outside-and-how-to-use-it)
+* [URX from the outside and how to use it](https://github.com/Hanzalt/Urx_documentation/wiki/URX-from-the-outside-and-how-to-use-it)
 * [How to move through menu](https://github.com/Hanzalt/Urx_documentation/wiki/How-to-move-through-menu)
 * [What is URX capable of](https://github.com/Hanzalt/Urx_documentation/wiki/What-is-URX-capable-of)
 # **Second part - assembly of URX**
