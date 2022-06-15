@@ -1,4 +1,4 @@
-[[https://github.com/Hanzalt/Urx_documentation/blob/main/wiki_images/logo.png|width=100px]]
+[[https://github.com/Hanzalt/Urx_documentation/blob/main/wiki_images/logo_final.svg|width=100px]]
 * [Home page](https://github.com/Hanzalt/Urx_documentation/wiki)
 # **First part - starting**
 * [URX from outside and how to use it](https://github.com/Hanzalt/Urx_documentation/wiki/URX-from-outside-and-how-to-use-it)
