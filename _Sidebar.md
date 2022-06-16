@@ -5,7 +5,7 @@
 * [How to move through menu](https://github.com/Hanzalt/Urx_documentation/wiki/How-to-move-through-menu)
 * [What is URX capable of](https://github.com/Hanzalt/Urx_documentation/wiki/What-is-URX-capable-of)
 # **Second part - assembly of URX**
-* [Content of kit](https://github.com/Hanzalt/Urx_documentation/wiki/Content-of-kit)
+* [Components to assemble the URX](https://github.com/Hanzalt/Urx_documentation/wiki/Components-to-assemble-the-URX)
 * [First pack](https://github.com/Hanzalt/Urx_documentation/wiki/First-pack)
 * [Second pack](https://github.com/Hanzalt/Urx_documentation/wiki/Second-pack)
 * [Third pack](https://github.com/Hanzalt/Urx_documentation/wiki/Third-pack)
