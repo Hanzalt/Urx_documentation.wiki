@@ -3,4 +3,4 @@ The second part of this documentation describes the assembly of the URX from the
 # Package contents and things needed to build the console
 Disassembled kit has 4 bags
 1. Bag (1)
-> Main circuit
+  - Main circuit
