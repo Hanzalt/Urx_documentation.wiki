@@ -5,6 +5,7 @@ Disassembled kit has 4 bags (in brackets are bags labels)
 1. Bag (1)
    - Main circuit
    - Led dot matrix display 16x16
+   - Power button
 2. Bag (2)
    - Secondary circuit
    - 0.91" OLED display 128x32
