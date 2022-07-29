@@ -5,3 +5,10 @@ gnd - yellow
 din - red
 cs - black
 cin - white
+# Display 16x16 - color schema
+| Type          | Color     |
+| ------------- | --------  |
+| vcc           | beige     | 
+| gnd           | yellow    |
+| cs            | red       |
+| cin           | white     | 
