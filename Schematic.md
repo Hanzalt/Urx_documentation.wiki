@@ -5,5 +5,14 @@
 | ------------- | --------  |
 | vcc           | beige     | 
 | gnd           | yellow    |
-| cs            | red       |
-| cin           | white     | 
+| din           | red       |
+| cs            | black     |
+| clk           | white     | 
+
+# Display OLED 0.91" - color schema
+| Type          | Color     |
+| ------------- | --------  |
+| vcc           | yellow    | 
+| gnd           | white     |
+| sck           | red       |
+| sda           | black     |
