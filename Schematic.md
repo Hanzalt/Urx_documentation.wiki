@@ -24,3 +24,9 @@
 | piezo pin     | red       | 
 | sck           | red       |
 | sda           | black     |
+# Urx debug cables
+| Position      | Type     |
+| ------------- | --------  |
+| left top      | pin 2     |
+| left bottom   | pin 13    | 
+| right top     | gnd       |
