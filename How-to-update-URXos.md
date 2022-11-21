@@ -25,6 +25,6 @@
 > 3. Add library: Click Sketch -> Include Library -> Add .ZIP Library...
 > 4. Then find URXos library: Firmware -> Urxos_library -> URXos_library_X-Y-Z.zip
 
-![3_Knihovna_importovani](https://user-images.githubusercontent.com/63101085/203100300-05b1cbd2-7949-4480-8dd8-9c22ba454c64.jpg=250x250)
+<img src="https://user-images.githubusercontent.com/63101085/203100300-05b1cbd2-7949-4480-8dd8-9c22ba454c64.jpg" alt="Library_import" height="250"/>
 Your Arduino IDE probably looks different, because I have downloaded One Dark theme from this link: https://github.com/konrad91/OneDarkArduino
 
