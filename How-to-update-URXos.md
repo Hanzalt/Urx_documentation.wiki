@@ -12,3 +12,19 @@
 > 3. Download and install arduino
 
 ![1_Arduino_stahovani](https://user-images.githubusercontent.com/63101085/203099674-40ab29de-6cd6-431e-86cc-acb59109b4ad.jpg)
+2. Download URXos and URXos library
+> 1. Click on this link: https://github.com/Hanzalt/Urx_documentation
+> 2. Click Code in green box
+> 3. Download zip
+> 4. After downloading zip file, extract all the files
+
+![2_Github_stahovani](https://user-images.githubusercontent.com/63101085/203100015-bd54bc46-7e72-4513-980f-05561a7d3209.jpg)
+3. Import URXos library
+> 1. URXos and URXos library is in folder Firmware
+> 2. Open URXos in Arduino IDE (just double click file URXos)
+> 3. Add library: Click Sketch -> Include Library -> Add .ZIP Library...
+> 4. Then find URXos library: Firmware -> Urxos_library -> URXos_library_X-Y-Z.zip
+
+![3_Knihovna_importovani](https://user-images.githubusercontent.com/63101085/203100300-05b1cbd2-7949-4480-8dd8-9c22ba454c64.jpg)
+Your Arduino IDE probably looks different, because I have downloaded One Dark theme from this link: https://github.com/konrad91/OneDarkArduino
+
