@@ -27,4 +27,6 @@
 
 ![3_Knihovna_importovani](https://user-images.githubusercontent.com/63101085/203101504-8239c8ec-2c53-4675-bac3-63b1862db263.jpg)
 Your Arduino IDE probably looks different, because I have downloaded One Dark theme from this link: https://github.com/konrad91/OneDarkArduino
-
+4. Download Arduino nano every board config
+> 1. Open board manager: Click Tools -> Board: "Something" -> Boards Manager...
+> 2. Then type: arduino nano every and install Arduino megaAVR Boards
