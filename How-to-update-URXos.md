@@ -7,4 +7,4 @@
 6. Upload code
 # Tutorial in pictures
 1. Download Arduino
-> 1. Click on this link: https://www.arduino.cc/en/software and download Arduino software for your os (I prefer Arduino 1.8.9 over 2.0) 
+  1. Click on this link: https://www.arduino.cc/en/software and download Arduino software for your os (I prefer Arduino 1.8.9 over 2.0) 
