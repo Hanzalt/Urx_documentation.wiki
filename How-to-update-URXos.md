@@ -36,7 +36,6 @@ Your Arduino IDE probably looks different, because I have downloaded One Dark th
 5. Plug in URX to your computer
 > 1. First connect cable to URX (micro usb on the right)
 > 2. Set board information: In Tools bar set
-
 > * Board -> Arduino megaAVR Boards -> Arduino Nano every
 > * Registers emulation -> None (ATMEGA4809)
 > * Port -> Port where you have arduino connected
@@ -45,4 +44,8 @@ Your Arduino IDE probably looks different, because I have downloaded One Dark th
 ![6a_Tools_registers_emulation](https://user-images.githubusercontent.com/63101085/203106395-864b9b41-0b20-4bc1-9b8e-148412dcb6cb.jpg)
 ![6b_Tools_port](https://user-images.githubusercontent.com/63101085/203106638-3c62cac4-c6cf-4220-87e0-e5af30c80b4c.jpg)
 6. Upload code
+> 1. Click on -> Upload (Arrow to the right)
+> 2. If you see this ERROR: avrdude: jtagmkII_initialize(): Cannot locate "flash" and "boot" memories in description, don't worry it's an internal error
 
+![7_Upload](https://user-images.githubusercontent.com/63101085/203107209-25ec5815-34bf-477e-8d67-6ea37114e893.jpg)
+HURRAH!! If you have followed all the steps you should have the new firmware in your URX, but if you have any problems just go to our discord and ask community what to do.
