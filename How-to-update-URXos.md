@@ -30,3 +30,7 @@ Your Arduino IDE probably looks different, because I have downloaded One Dark th
 4. Download Arduino nano every board config
 > 1. Open board manager: Click Tools -> Board: "Something" -> Boards Manager...
 > 2. Then type: arduino nano every and install Arduino megaAVR Boards
+
+
+![4_Deska_arduino_nano_every](https://user-images.githubusercontent.com/63101085/203105167-d34004c5-9d90-4d04-a795-9a3be75149a2.jpg)
+![5_Board_manager](https://user-images.githubusercontent.com/63101085/203105179-d95950ea-50b0-4345-8c0a-00c786be716c.jpg)
