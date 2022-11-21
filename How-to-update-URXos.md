@@ -36,7 +36,13 @@ Your Arduino IDE probably looks different, because I have downloaded One Dark th
 5. Plug in URX to your computer
 > 1. First connect cable to URX (micro usb on the right)
 > 2. Set board information: In Tools bar set
+
 > * Board -> Arduino megaAVR Boards -> Arduino Nano every
 > * Registers emulation -> None (ATMEGA4809)
 > * Port -> Port where you have arduino connected
+
+![6_Tools_board](https://user-images.githubusercontent.com/63101085/203106494-2a56514f-103c-45eb-ab3c-8054ed758c6c.jpg)
+![6a_Tools_registers_emulation](https://user-images.githubusercontent.com/63101085/203106395-864b9b41-0b20-4bc1-9b8e-148412dcb6cb.jpg)
+![6b_Tools_port](https://user-images.githubusercontent.com/63101085/203106638-3c62cac4-c6cf-4220-87e0-e5af30c80b4c.jpg)
+6. Upload code
 
