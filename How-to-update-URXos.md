@@ -8,3 +8,5 @@
 # Tutorial in pictures
 1. Download Arduino
 > 1. Click on this link: https://www.arduino.cc/en/software and download Arduino software for your os (I prefer Arduino 1.8.9 over 2.0) 
+> 2. If you have windows download: Windows Win 7 and newer not Windows app
+> 3. Download and install arduino
