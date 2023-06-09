@@ -27,6 +27,6 @@
 # Urx debug cables
 | Position      | Type     |
 | ------------- | --------  |
-| left top      | pin 2     |
-| left bottom   | pin 13    | 
+| left top      | pin 13    |
+| left bottom   | pin 2     | 
 | right top     | gnd       |
